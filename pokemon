@@ -1,0 +1,24 @@
+import pandas as pd
+
+# Load the CSV file
+df = pd.read_csv('pokemon_data.csv')
+
+# Print column names and their data types
+for col in df.columns:
+    print(f"{col}: {df[col].dtype}")
+
+
+Here’s a Python script that will output all variable (column) names and their inferred data types from your pokemon_data.csv file:
+
+How to use:
+
+Save this script as output_column_types.py in your workspace.
+Open a terminal in VS Code.
+Run:
+This will print each variable name and its data type.
+
+The dataset contains information about various Pokémon, including both categorical and numerical details.
+The categorical columns consist of Name, Type 1, and Type 2, which describe each Pokémon’s identity and
+elemental classifications. The numerical columns include HP, Attack, Defense, and Speed, which represent
+measurable stats used to compare and analyze the strengths of different Pokémon. Together, these columns
+provide a structured overview of both descriptive and performance-related attributes in the dataset.
